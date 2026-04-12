@@ -1,5 +1,4 @@
 /.idea
-.tmp
-.log
-.csv
-
+*.tmp
+*.log
+*.csv
