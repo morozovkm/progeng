@@ -1,1 +1,1 @@
-print('добавился пользователь Senya Senin')
+print('добавился пользователь Senya Senin...')
